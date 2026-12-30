@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 type Player = { id: string; name: string; position: string; foot: string; note?: string };
 const players: Player[] = [
@@ -37,6 +37,7 @@ export default function Home() {
  const [selectedPlayer,setSelectedPlayer]=useState<Player|null>(null);
  const [notice,setNotice]=useState("");
  const [sound,setSound]=useState(false);
+ useEffect(()=>{if(!selectedPlayer)return;const onKeyDown=(event:KeyboardEvent)=>{if(event.key==="Escape")setSelectedPlayer(null)};window.addEventListener("keydown",onKeyDown);return()=>window.removeEventListener("keydown",onKeyDown)},[selectedPlayer]);
  const filtered=useMemo(()=>players.filter(p=>(p.name.toLowerCase().includes(query.toLowerCase())||p.position.toLowerCase().includes(query.toLowerCase()))&&(position==="All positions"||p.position===position)),[query,position]);
  const moments=videos.filter(v=>category==="All moments"||v.category===category);
  return <main className="min-h-screen bg-[#f3f1e8] text-[#10251e]">
