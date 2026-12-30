@@ -1,38 +1,35 @@
-# KSI Football Scouting Centre
+# KSI Football Club — International Scouting Website
 
-An isolated digital platform for KSI Football Club and KSI Football Academy. This repository is separate from the KSI Intelligence real-estate project.
+A premium, responsive public website and scouting destination for KSI Football Club. Development is isolated on the `ksi-official-website-premium` branch; the main branch and standalone scouting portfolio remain separate.
 
-## Project status
-Initial project brief and implementation guardrails. No production deployment is configured.
+## Current development preview
+- Premium club homepage and responsive navigation.
+- Searchable player directory containing the ten supplied catalogue records.
+- Basic profile detail dialogs with no public dates of birth or private contact details.
+- Country Cup gallery with nine currently supplied YouTube links, including the Championship Film.
+- Category filters for Championship, Goals, Attacking Play and Ball Control.
+- Academy and club leadership sections.
+- Scout enquiry form preview (not connected to a server or email delivery).
 
-## Goals
-- Premium international club website and player scouting centre
-- Player profiles with searchable, verified attributes and statistics
-- Admin-managed photo/video uploads and media gallery
-- Secure scout enquiry workflow
-- Admin create/edit/unpublish/archive and publish-after-validation controls
-- Optional bulk import from CSV/Excel
-- Responsive accessibility-first design
-- Keep confidential and unpublished player data protected
+## Source and publishing safeguards
+- Use only KSI-approved crest, photographs, staff information, player details and match media.
+- Do not invent player statistics, height, nationality, preferred foot, match history or achievements.
+- Some player records may relate to minors. Public player identity, photographs and footage require club review and applicable parent/guardian authorization before publication.
+- Do not publish dates of birth, private contact details or confidential scouting notes on public pages.
+- KSI-008 has no player photograph in the currently supplied asset archive. KSI-010 remains a provisional identity-pending record.
+- Player-specific video attribution must only be added after identity is confirmed by the club.
+- The current scout enquiry form is a visual preview; it does not submit or store information.
 
-## Implementation guardrails
-- Use only KSI-approved logo, photos, staff details, and player information. Do not substitute unrelated stock imagery for supplied assets.
-- Never invent player statistics, height, preferred foot, nationality, match history, or achievements. Leave unknown fields blank.
-- Players currently supplied for initial content:
-  - Maduike Chidera Vincent — date of birth 05/10/2009; position DM; jersey 10.
-  - Billal Haruna — date of birth 20/08/2009; position CF; jersey 11.
-- Both listed players are minors. Add a guardian/club authorization and safeguarding publication check before making a profile or media public.
-- Auth, database, private media storage, validation, access control and enquiry abuse protection must be implemented before calling this a production-ready system.
-- Do not connect to or change the `ksi-intelligence` project or repository.
-- Keep all work in preview/test until explicit production authorization.
+## Production requirements still outstanding
+- Integrate and verify the official crest, stadium image and player photo assets.
+- Complete protected admin authentication and media upload workflows.
+- Connect a secure enquiry endpoint with validation, abuse protection and appropriate notifications.
+- Add privacy, consent and content approval controls.
+- Run a production build, automated checks, accessibility review, responsive browser QA and performance checks.
+- Configure and verify a preview deployment before any separately approved production launch.
 
-## Proposed stack
-Next.js App Router + TypeScript + Tailwind CSS. Select database/auth/media integrations only after checking the project's connected services and credentials; never commit secrets.
+## Technology
+Next.js App Router, React, TypeScript and Tailwind CSS. Never commit secrets or credentials.
 
-## Phases
-1. Repository and visual foundation.
-2. Premium public landing page, club/staff pages, responsive navigation, and gallery shell.
-3. Searchable scouting directory and player profile templates.
-4. Authenticated admin CRUD, protected uploads, validation, publishing controls, and safe unpublishing.
-5. Scout enquiry workflow, notification handling, anti-spam, and privacy protections.
-6. Tests, accessibility/performance checks, preview review, then separately approved deployment.
+## Working rule
+Keep all changes on the dedicated development branch until reviewed. Do not modify the main branch or the separate offline KSI scouting portfolio without explicit authorization.
