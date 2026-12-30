@@ -36,6 +36,7 @@ export default function Home() {
  const [selected,setSelected]=useState(videos[0]);
  const [selectedPlayer,setSelectedPlayer]=useState<Player|null>(null);
  const [notice,setNotice]=useState("");
+ const [mobileMenuOpen,setMobileMenuOpen]=useState(false);
  const [sound,setSound]=useState(false);
  useEffect(()=>{if(!selectedPlayer)return;const onKeyDown=(event:KeyboardEvent)=>{if(event.key==="Escape")setSelectedPlayer(null)};window.addEventListener("keydown",onKeyDown);return()=>window.removeEventListener("keydown",onKeyDown)},[selectedPlayer]);
  const filtered=useMemo(()=>players.filter(p=>(p.name.toLowerCase().includes(query.toLowerCase())||p.position.toLowerCase().includes(query.toLowerCase()))&&(position==="All positions"||p.position===position)),[query,position]);
@@ -45,8 +46,9 @@ export default function Home() {
    <div className="container flex min-h-[76px] items-center justify-between gap-5">
     <a href="#home" className="flex items-center gap-3"><span className="ksi-crest-shell grid h-12 w-12 place-items-center"><span className="ksi-crest grid h-10 w-10 place-items-center border border-[#d8c28a] bg-[#0b3b2d] text-xs font-black text-[#d8c28a]">KSI</span></span><span><strong className="block text-xs tracking-[.2em]">KSI FOOTBALL CLUB</strong><span className="text-[9px] tracking-[.18em] text-white/55">INTERNATIONAL SCOUTING</span></span></a>
     <nav className="hidden items-center gap-7 text-xs tracking-wide md:flex"><a href="#club">The Club</a><a href="#players">Players</a><a href="#country-cup">Country Cup</a><a href="#academy">Academy</a></nav>
-    <a className="btn" href="#scouts">Scout enquiries <Arrow/></a>
+    <div className="flex items-center gap-2"><a className="btn hidden sm:inline-flex" href="#scouts">Scout enquiries <Arrow/></a><button type="button" className="grid h-11 w-11 place-items-center border border-white/25 text-lg md:hidden" aria-label={mobileMenuOpen?"Close navigation menu":"Open navigation menu"} aria-expanded={mobileMenuOpen} aria-controls="ksi-mobile-navigation" onClick={()=>setMobileMenuOpen(v=>!v)}>{mobileMenuOpen?"✕":"☰"}</button></div>
    </div>
+   {mobileMenuOpen&&<nav id="ksi-mobile-navigation" aria-label="Mobile navigation" className="border-t border-white/10 bg-[#071c17] px-6 py-4 md:hidden"><div className="container flex flex-col gap-1">{[["The Club","#club"],["Players","#players"],["Country Cup","#country-cup"],["Academy","#academy"],["Scout enquiries","#scouts"]].map(([label,href])=><a key={href} href={href} onClick={()=>setMobileMenuOpen(false)} className="border-b border-white/10 py-3 text-sm text-white/85">{label} <span className="float-right text-[#d8c28a]">↗</span></a>)}</div></nav>}
   </header>
   <section id="home" className="relative overflow-hidden bg-[#071c17] text-white">
    <div className="absolute inset-0 bg-cover bg-center opacity-35" style={{backgroundImage:"radial-gradient(ellipse at 72% 42%,rgba(201,170,104,.16),transparent 38%),linear-gradient(115deg,#061a15 0%,#0b3025 54%,#061a15 100%)"}}/>
