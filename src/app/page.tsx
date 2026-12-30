@@ -38,7 +38,7 @@ export default function Home() {
  const [notice,setNotice]=useState("");
  const [mobileMenuOpen,setMobileMenuOpen]=useState(false);
  const [sound,setSound]=useState(false);
- useEffect(()=>{if(!selectedPlayer)return;const onKeyDown=(event:KeyboardEvent)=>{if(event.key==="Escape")setSelectedPlayer(null)};window.addEventListener("keydown",onKeyDown);return()=>window.removeEventListener("keydown",onKeyDown)},[selectedPlayer]);
+ useEffect(()=>{if(!selectedPlayer&&!mobileMenuOpen)return;const onKeyDown=(event:KeyboardEvent)=>{if(event.key==="Escape"){setSelectedPlayer(null);setMobileMenuOpen(false)}};window.addEventListener("keydown",onKeyDown);return()=>window.removeEventListener("keydown",onKeyDown)},[selectedPlayer,mobileMenuOpen]);
  const filtered=useMemo(()=>players.filter(p=>(p.name.toLowerCase().includes(query.toLowerCase())||p.position.toLowerCase().includes(query.toLowerCase()))&&(position==="All positions"||p.position===position)),[query,position]);
  const moments=videos.filter(v=>category==="All moments"||v.category===category);
  return <main className="min-h-screen bg-[#f3f1e8] text-[#10251e]">
