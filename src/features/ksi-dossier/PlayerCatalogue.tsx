@@ -1,10 +1,11 @@
 "use client";
-import {useMemo,useState} from "react";
+import {useEffect,useMemo,useState} from "react";
 import players from "./players.json";
 import "./ksi-dossier.css";
 type Player=(typeof players)[number];
 export default function PlayerCatalogue(){
  const [query,setQuery]=useState(""); const [position,setPosition]=useState("All positions"); const [selected,setSelected]=useState<Player|null>(null);
+ useEffect(()=>{if(!selected)return;const closeOnEscape=(event:KeyboardEvent)=>{if(event.key==="Escape")setSelected(null)};window.addEventListener("keydown",closeOnEscape);return()=>window.removeEventListener("keydown",closeOnEscape)},[selected]);
  const positions=useMemo(()=>["All positions",...Array.from(new Set(players.map(p=>p.position)))],[]);
  const visible=players.filter(p=>(p.name.toLowerCase().includes(query.toLowerCase())||p.id.toLowerCase().includes(query.toLowerCase()))&&(position==="All positions"||p.position===position));
  return <section className="ksi-dossier" aria-label="KSI International Talent Dossier">
