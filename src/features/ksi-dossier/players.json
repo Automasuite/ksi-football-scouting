@@ -1,0 +1,112 @@
+[
+  {
+    "id": "KSI-001",
+    "name": "Chibuike David Chukwu",
+    "position": "Right Wing-Back",
+    "foot": "Right",
+    "status": "complete",
+    "images": {
+      "webPortrait": "players/KSI-001/web/portrait-primary-800.webp",
+      "portraitPrimary": "players/KSI-001/portrait-primary.jpg"
+    }
+  },
+  {
+    "id": "KSI-002",
+    "name": "Maduike Chidera Vincent",
+    "position": "Defensive Midfield",
+    "foot": "Right",
+    "status": "complete",
+    "images": {
+      "webPortrait": "players/KSI-002/web/portrait-primary-800.webp",
+      "portraitPrimary": "players/KSI-002/portrait-primary.jpg"
+    }
+  },
+  {
+    "id": "KSI-003",
+    "name": "Oodo Jude",
+    "position": "Centre-Back",
+    "foot": "Right",
+    "status": "complete",
+    "images": {
+      "webPortrait": "players/KSI-003/web/portrait-primary-800.webp",
+      "portraitPrimary": "players/KSI-003/portrait-primary.jpg"
+    }
+  },
+  {
+    "id": "KSI-004",
+    "name": "Billal Haruna",
+    "position": "Central Forward",
+    "foot": "Right",
+    "status": "complete",
+    "images": {
+      "webPortrait": "players/KSI-004/web/portrait-primary-800.webp",
+      "portraitPrimary": "players/KSI-004/portrait-primary.jpg"
+    }
+  },
+  {
+    "id": "KSI-005",
+    "name": "Aondona Dickson Michael",
+    "position": "Left Back / Winger",
+    "foot": "Left",
+    "status": "complete",
+    "images": {
+      "webPortrait": "players/KSI-005/web/portrait-primary-800.webp",
+      "portraitPrimary": "players/KSI-005/portrait-primary.jpg"
+    }
+  },
+  {
+    "id": "KSI-006",
+    "name": "Wisdom Enokela",
+    "position": "Goalkeeper",
+    "foot": "Not supplied",
+    "status": "complete",
+    "images": {
+      "webPortrait": "players/KSI-006/web/portrait-primary-800.webp",
+      "portraitPrimary": "players/KSI-006/portrait-primary.jpg"
+    }
+  },
+  {
+    "id": "KSI-007",
+    "name": "Samuel Bassey",
+    "position": "Left Wing / Right Back",
+    "foot": "Right",
+    "status": "complete",
+    "images": {
+      "webPortrait": "players/KSI-007/web/portrait-primary-800.webp",
+      "portraitPrimary": "players/KSI-007/portrait-primary.jpg"
+    }
+  },
+  {
+    "id": "KSI-008",
+    "name": "Rasheed Isah",
+    "position": "Left-Wing Forward",
+    "foot": "Left",
+    "status": "photograph-pending",
+    "images": {
+      "webPortrait": "players/KSI-008/web/portrait-primary-800.webp",
+      "portraitPrimary": "players/KSI-008/portrait-primary.jpg"
+    }
+  },
+  {
+    "id": "KSI-009",
+    "name": "Jibrin Theophilus",
+    "position": "Attacking Midfield",
+    "foot": "Right",
+    "status": "complete",
+    "images": {
+      "webPortrait": "players/KSI-009/web/portrait-primary-800.webp",
+      "portraitPrimary": "players/KSI-009/portrait-primary.jpg"
+    }
+  },
+  {
+    "id": "KSI-010",
+    "name": "Identity Pending",
+    "position": "Profile Under Review",
+    "foot": "Not supplied",
+    "status": "provisional",
+    "images": {
+      "webPortrait": "players/KSI-010/web/portrait-primary-800.webp",
+      "portraitPrimary": "players/KSI-010/portrait-primary.jpg"
+    }
+  }
+]
